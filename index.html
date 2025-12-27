@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Startup Landing Page</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    body {
+      background-color: #000;
+      color: #fff;
+    }
+
+    :root {
+      --yellow: #ffb400;
+    }
+
+    /* ---------------- NAVBAR ---------------- */
+    header {
+      position: sticky;
+      top: 0;
+      background: var(--yellow);
+      z-index: 1000;
+    }
+
+    .navbar {
+      max-width: 1200px;
+      margin: auto;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 20px;
+      color: #000;
+    }
+
+    .nav-links a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #000;
+      font-weight: 500;
+    }
+
+    /* ---------------- INTRO SECTION ---------------- */
+    .intro {
+      max-width: 1200px;
+      margin: auto;
+      padding: 80px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+    }
+
+    .intro-text {
+      max-width: 550px;
+    }
+
+    .intro-text h1 {
+      font-size: 36px;
+      margin-bottom: 16px;
+    }
+
+    .intro-text p {
+      font-size: 14px;
+      line-height: 1.7;
+      margin-bottom: 24px;
+      color: #ddd;
+    }
+
+    .btn {
+      background: var(--yellow);
+      color: #000;
+      padding: 12px 28px;
+      border: none;
+      border-radius: 30px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .intro-image img {
+      /* max-width: 280px; */
+      border-radius: 8px;
+    }
+
+    /* ---------------- CONTACT SECTION ---------------- */
+    .contact {
+      max-width: 1200px;
+      margin: auto;
+      padding: 40px 24px;
+    }
+
+    .contact h2 {
+      color: var(--yellow);
+      margin-bottom: 24px;
+    }
+
+    .contact form {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .contact input {
+      width: 100%;
+      padding: 14px 18px;
+      background: transparent;
+      border: 1px solid var(--yellow);
+      border-radius: 30px;
+      color: #fff;
+      outline: none;
+    }
+
+    /* Remove blue outline */
+    .contact input:focus {
+      outline: none;
+      box-shadow: none;
+    }
+
+    .row {
+      display: flex;
+      gap: 16px;
+    }
+
+    .submit-btn {
+      align-self: center;
+      margin-top: 16px;
+    }
+
+    /* ---------------- TABLE SECTION ---------------- */
+    .table-section {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 24px 60px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    th, td {
+      border: 1px solid var(--yellow);
+      padding: 14px;
+      text-align: left;
+      font-size: 14px;
+    }
+
+    th {
+      color: var(--yellow);
+      font-weight: 600;
+    }
+
+    tfoot td {
+      background: var(--yellow);
+      color: #000;
+      font-weight: 600;
+    }
+
+    /* ---------------- RESPONSIVE ---------------- */
+    @media (max-width: 900px) {
+      .intro {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .row {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Startup</div>
+      <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">About Us</a>
+        <a href="#">Contact Us</a>
+        <a href="#">Login</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- INTRO SECTION -->
+  <section class="intro">
+    <div class="intro-text">
+      <h1>Startup Landing Page</h1>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+      </p>
+      <button class="btn">Login</button>
+    </div>
+
+    <div class="intro-image">
+      <!-- Replace src with Figma-exported image -->
+      <img width="697px" height="482px" src="image.png" alt="Jeff Bezos">
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Name">
+      <input type="email" placeholder="Email">
+      <div class="row">
+        <input type="text" placeholder="Mobile Number">
+        <input type="text" placeholder="City">
+      </div>
+      <button class="btn submit-btn">Submit Form</button>
+    </form>
+  </section>
+
+  <!-- TABLE SECTION -->
+  <section class="table-section">
+    <table>
+      <thead>
+        <tr>
+          <th>SNO.</th>
+          <th>Startup Name</th>
+          <th>Startup Description</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>1.</td>
+          <td>WowIndia</td>
+          <td>A startup with WOW ideas.</td>
+        </tr>
+        <tr>
+          <td>2.</td>
+          <td>Lorem Ipsum</td>
+          <td>Lorem ipsum text</td>
+        </tr>
+        <tr>
+          <td>3.</td>
+          <td>Lorem Ipsum</td>
+          <td>Lorem ipsum text</td>
+        </tr>
+      </tbody>
+
+      <tfoot>
+        <tr>
+          <td>00.</td>
+          <td>Final Footer</td>
+          <td>Lorem Ipsum Text</td>
+        </tr>
+      </tfoot>
+    </table>
+  </section>
+
+</body>
+</html>
